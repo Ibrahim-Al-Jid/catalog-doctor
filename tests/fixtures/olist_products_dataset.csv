@@ -1,0 +1,16 @@
+product_id,product_category_name,product_name_lenght,product_description_lenght,product_photos_qty,product_weight_g,product_length_cm,product_height_cm,product_width_cm
+3aa071139cb16b67ca9e5dea641aaa2f,artes,44.0,276.0,1.0,1000.0,30.0,18.0,20.0
+9dc1a7de274444849c219cff195d0b71,utilidades_domesticas,37.0,402.0,4.0,625.0,20.0,17.0,13.0
+a41e356c76fab66334f36de622ecbd3a,,,,,650.0,17.0,14.0,12.0
+d8dee61c2034d6d075997acef1870e9b,,,,,300.0,16.0,7.0,20.0
+56139431d72cd51f19eb9f7dae4d1617,,,,,200.0,20.0,20.0,20.0
+0152cb427657428c06633fce6d721da4,alimentos,57.0,606.0,3.0,150.0,22.0,4.0,17.0
+09ff539a621711667c43eba6a3bd8466,bebes,60.0,865.0,3.0,,,,
+81781c0fed9fe1ad6e8c81fca1e1cb08,cama_mesa_banho,51.0,529.0,1.0,0.0,30.0,25.0,30.0
+0d94e21c8156ffa3dcb77cb1d456ef80,cool_stuff,50.0,323.0,2.0,50.0,61.0,61.0,61.0
+8038040ee2a71048d4bdbbdc985b69ab,cama_mesa_banho,48.0,528.0,1.0,0.0,30.0,25.0,30.0
+36ba42dd187055e1fbe943b2d11430ca,cama_mesa_banho,53.0,528.0,1.0,0.0,30.0,25.0,30.0
+1e114096c8024159923dcf2c857e4ca4,alimentos,57.0,606.0,3.0,150.0,22.0,4.0,17.0
+5eb564652db742ff8f28759cd8d2652a,,,,,,,,
+e673e90efa65a5409ff4196c038bb5af,cama_mesa_banho,53.0,528.0,1.0,0.0,30.0,25.0,30.0
+2b752ed328ea866e4721ca4e236a416c,moveis_cozinha_area_de_servico_jantar_e_jardim,47.0,2201.0,4.0,30000.0,16.0,2.0,11.0
